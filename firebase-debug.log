@@ -1,0 +1,22 @@
+[debug] [2025-11-27T09:46:05.437Z] ----------------------------------------------------------------------
+[debug] [2025-11-27T09:46:05.440Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\neilm\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js init
+[debug] [2025-11-27T09:46:05.440Z] CLI Version:   14.24.2
+[debug] [2025-11-27T09:46:05.440Z] Platform:      win32
+[debug] [2025-11-27T09:46:05.441Z] Node Version:  v24.11.0
+[debug] [2025-11-27T09:46:05.441Z] Time:          Thu Nov 27 2025 17:46:05 GMT+0800 (Singapore Standard Time)
+[debug] [2025-11-27T09:46:05.441Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-11-27T09:46:05.443Z] >>> [apiv2][query] GET https://firebase-public.firebaseio.com/cli.json [none]
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  C:\Users\neilm\OneDrive\Desktop\UOSHO_ADMIN_DASHBOARD
+
+[debug] [2025-11-27T09:46:05.942Z] <<< [apiv2][status] GET https://firebase-public.firebaseio.com/cli.json 200
+[debug] [2025-11-27T09:46:05.942Z] <<< [apiv2][body] GET https://firebase-public.firebaseio.com/cli.json {"cloudBuildErrorAfter":1594252800000,"cloudBuildWarnAfter":1590019200000,"defaultNode10After":1594252800000,"minVersion":"3.0.5","node8DeploysDisabledAfter":1613390400000,"node8RuntimeDisabledAfter":1615809600000,"node8WarnAfter":1600128000000}
